@@ -26,7 +26,7 @@
     "name": "2Piece",
     "nationality": "United States",
     "region": "NA",
-    "rlcsLanAppearances": 3,
+    "rlcsLanAppearances": 4,
     "team": "Virtus.pro"
   },
   {
@@ -36,7 +36,7 @@
     "name": "Abdullah",
     "nationality": "Saudi Arabia",
     "region": "MENA",
-    "rlcsLanAppearances": 2,
+    "rlcsLanAppearances": 3,
     "team": "R8 Esports"
   },
   {
@@ -56,7 +56,7 @@
     "name": "accro",
     "nationality": "England",
     "region": "EU",
-    "rlcsLanAppearances": 1,
+    "rlcsLanAppearances": 2,
     "team": "Man City Esports"
   },
   {
@@ -86,7 +86,7 @@
     "name": "ajg",
     "nationality": "Argentina",
     "region": "EU",
-    "rlcsLanAppearances": 4,
+    "rlcsLanAppearances": 5,
     "team": "Mate y Tapa"
   },
   {
@@ -117,7 +117,7 @@
     "nationality": "France",
     "region": "EU",
     "rlcsLanAppearances": 8,
-    "team": "Geekay Esports"
+    "team": "None"
   },
   {
     "DOB": "21-07-2003",
@@ -166,7 +166,7 @@
     "name": "Archie",
     "nationality": "England",
     "region": "EU",
-    "rlcsLanAppearances": 12,
+    "rlcsLanAppearances": 13,
     "team": "Gentle Mates"
   },
   {
@@ -196,7 +196,7 @@
     "name": "Atomic",
     "nationality": "United States",
     "region": "NA",
-    "rlcsLanAppearances": 15,
+    "rlcsLanAppearances": 16,
     "team": "NRG"
   },
   {
@@ -206,7 +206,7 @@
     "name": "AtomiK",
     "nationality": "Spain",
     "region": "EU",
-    "rlcsLanAppearances": 5,
+    "rlcsLanAppearances": 6,
     "team": "Mate y Tapa"
   },
   {
@@ -216,7 +216,7 @@
     "name": "Atow.",
     "nationality": "Belgium",
     "region": "EU",
-    "rlcsLanAppearances": 13,
+    "rlcsLanAppearances": 14,
     "team": "Karmine Corp"
   },
   {
@@ -257,7 +257,7 @@
     "nationality": "Belgium",
     "region": "EU",
     "rlcsLanAppearances": 4,
-    "team": "Waiting Screen"
+    "team": "TRKF Esport"
   },
   {
     "DOB": "15-05-2004",
@@ -266,7 +266,7 @@
     "name": "Aztr\u00f8",
     "nationality": "Brazil",
     "region": "SAM",
-    "rlcsLanAppearances": 7,
+    "rlcsLanAppearances": 8,
     "team": "MIBR"
   },
   {
@@ -276,7 +276,7 @@
     "name": "bananahead",
     "nationality": "Australia",
     "region": "OCE",
-    "rlcsLanAppearances": 13,
+    "rlcsLanAppearances": 14,
     "team": "Wildcard"
   },
   {
@@ -296,7 +296,7 @@
     "name": "BeastMode",
     "nationality": "United States",
     "region": "NA",
-    "rlcsLanAppearances": 12,
+    "rlcsLanAppearances": 13,
     "team": "NRG"
   },
   {
@@ -306,7 +306,7 @@
     "name": "Bemmz",
     "nationality": "Brazil",
     "region": "SAM",
-    "rlcsLanAppearances": 3,
+    "rlcsLanAppearances": 4,
     "team": "Bigodes"
   },
   {
@@ -366,7 +366,7 @@
     "name": "Catalysm",
     "nationality": "Germany",
     "region": "APAC",
-    "rlcsLanAppearances": 6,
+    "rlcsLanAppearances": 7,
     "team": "TSM"
   },
   {
@@ -386,7 +386,7 @@
     "name": "CHEESE.",
     "nationality": "United States",
     "region": "NA",
-    "rlcsLanAppearances": 5,
+    "rlcsLanAppearances": 6,
     "team": "FUT Esports"
   },
   {
@@ -411,12 +411,12 @@
   },
   {
     "DOB": "05-09-2005",
-    "fullName": "Nick Iwanski",
+    "fullName": "Nicholas Iwanski",
     "id": 76584,
     "name": "Chronic",
     "nationality": "United States",
     "region": "NA",
-    "rlcsLanAppearances": 13,
+    "rlcsLanAppearances": 14,
     "team": "FUT Esports"
   },
   {
@@ -456,7 +456,7 @@
     "name": "crr",
     "nationality": "Spain",
     "region": "EU",
-    "rlcsLanAppearances": 8,
+    "rlcsLanAppearances": 9,
     "team": "Ninjas in Pyjamas"
   },
   {
@@ -466,7 +466,7 @@
     "name": "Daniel",
     "nationality": "United States",
     "region": "NA",
-    "rlcsLanAppearances": 12,
+    "rlcsLanAppearances": 13,
     "team": "NRG"
   },
   {
@@ -516,7 +516,7 @@
     "name": "diaz",
     "nationality": "Brazil",
     "region": "NA",
-    "rlcsLanAppearances": 4,
+    "rlcsLanAppearances": 5,
     "team": "Spacestation Gaming"
   },
   {
@@ -536,7 +536,7 @@
     "name": "Dorito",
     "nationality": "Spain",
     "region": "EU",
-    "rlcsLanAppearances": 3,
+    "rlcsLanAppearances": 4,
     "team": "Mate y Tapa"
   },
   {
@@ -546,7 +546,7 @@
     "name": "dralii",
     "nationality": "Morocco",
     "region": "MENA",
-    "rlcsLanAppearances": 7,
+    "rlcsLanAppearances": 8,
     "team": "Team Falcons"
   },
   {
@@ -586,7 +586,7 @@
     "name": "DRUFINHO",
     "nationality": "Brazil",
     "region": "SAM",
-    "rlcsLanAppearances": 9,
+    "rlcsLanAppearances": 10,
     "team": "Bigodes"
   },
   {
@@ -606,7 +606,7 @@
     "name": "ejby",
     "nationality": "Denmark",
     "region": "EU",
-    "rlcsLanAppearances": 1,
+    "rlcsLanAppearances": 2,
     "team": "Man City Esports"
   },
   {
@@ -627,7 +627,7 @@
     "nationality": "United States",
     "region": "NA",
     "rlcsLanAppearances": 1,
-    "team": "Gen.G Mobil1 Racing"
+    "team": "None"
   },
   {
     "DOB": "31-10-2002",
@@ -636,7 +636,7 @@
     "name": "ExoTiiK",
     "nationality": "France",
     "region": "EU",
-    "rlcsLanAppearances": 14,
+    "rlcsLanAppearances": 15,
     "team": "Team Vitality"
   },
   {
@@ -677,7 +677,7 @@
     "nationality": "France",
     "region": "EU",
     "rlcsLanAppearances": 6,
-    "team": "Geekay Esports"
+    "team": "None"
   },
   {
     "DOB": "31-10-1996",
@@ -696,7 +696,7 @@
     "name": "Fever",
     "nationality": "Australia",
     "region": "OCE",
-    "rlcsLanAppearances": 13,
+    "rlcsLanAppearances": 14,
     "team": "Wildcard"
   },
   {
@@ -736,7 +736,7 @@
     "name": "Firstkiller",
     "nationality": "United States",
     "region": "NA",
-    "rlcsLanAppearances": 16,
+    "rlcsLanAppearances": 17,
     "team": "Shopify Rebellion"
   },
   {
@@ -757,7 +757,7 @@
     "nationality": "Germany",
     "region": "EU",
     "rlcsLanAppearances": 3,
-    "team": "PWR"
+    "team": "None"
   },
   {
     "DOB": "22-02-1996",
@@ -777,7 +777,7 @@
     "nationality": "United States",
     "region": "NA",
     "rlcsLanAppearances": 11,
-    "team": "G.A.S."
+    "team": "g.g.s"
   },
   {
     "DOB": "14-10-2005",
@@ -786,7 +786,7 @@
     "name": "Ghaazi",
     "nationality": "Saudi Arabia",
     "region": "MENA",
-    "rlcsLanAppearances": 2,
+    "rlcsLanAppearances": 3,
     "team": "R8 Esports"
   },
   {
@@ -826,7 +826,7 @@
     "name": "gunz",
     "nationality": "South Africa",
     "region": "SSA",
-    "rlcsLanAppearances": 2,
+    "rlcsLanAppearances": 3,
     "team": "Five Fears"
   },
   {
@@ -936,7 +936,7 @@
     "name": "Joreuz",
     "nationality": "Netherlands",
     "region": "EU",
-    "rlcsLanAppearances": 12,
+    "rlcsLanAppearances": 13,
     "team": "Ninjas in Pyjamas"
   },
   {
@@ -956,7 +956,7 @@
     "name": "jstn.",
     "nationality": "United States",
     "region": "NA",
-    "rlcsLanAppearances": 11,
+    "rlcsLanAppearances": 12,
     "team": "FUT Esports"
   },
   {
@@ -966,7 +966,7 @@
     "name": "juicy",
     "nationality": "France",
     "region": "EU",
-    "rlcsLanAppearances": 9,
+    "rlcsLanAppearances": 10,
     "team": "Karmine Corp"
   },
   {
@@ -1046,7 +1046,7 @@
     "name": "Kevin",
     "nationality": "Thailand",
     "region": "APAC",
-    "rlcsLanAppearances": 3,
+    "rlcsLanAppearances": 4,
     "team": "TSM"
   },
   {
@@ -1056,7 +1056,7 @@
     "name": "Kiileerrz",
     "nationality": "Saudi Arabia",
     "region": "MENA",
-    "rlcsLanAppearances": 9,
+    "rlcsLanAppearances": 10,
     "team": "Team Falcons"
   },
   {
@@ -1076,7 +1076,7 @@
     "name": "kofyr",
     "nationality": "Mexico",
     "region": "NA",
-    "rlcsLanAppearances": 5,
+    "rlcsLanAppearances": 6,
     "team": "Shopify Rebellion"
   },
   {
@@ -1097,7 +1097,7 @@
     "nationality": "Italy",
     "region": "EU",
     "rlcsLanAppearances": 4,
-    "team": "GHT"
+    "team": "None"
   },
   {
     "DOB": "20-02-2006",
@@ -1166,7 +1166,7 @@
     "name": "Lj",
     "nationality": "United States",
     "region": "NA",
-    "rlcsLanAppearances": 11,
+    "rlcsLanAppearances": 12,
     "team": "Shopify Rebellion"
   },
   {
@@ -1176,7 +1176,7 @@
     "name": "Lostt.",
     "nationality": "Brazil",
     "region": "SAM",
-    "rlcsLanAppearances": 11,
+    "rlcsLanAppearances": 12,
     "team": "FURIA"
   },
   {
@@ -1186,7 +1186,7 @@
     "name": "M0nkey M00n",
     "nationality": "France",
     "region": "EU",
-    "rlcsLanAppearances": 14,
+    "rlcsLanAppearances": 15,
     "team": "Twisted Minds"
   },
   {
@@ -1206,7 +1206,7 @@
     "name": "M7md",
     "nationality": "Kuwait",
     "region": "MENA",
-    "rlcsLanAppearances": 1,
+    "rlcsLanAppearances": 2,
     "team": "R8 Esports"
   },
   {
@@ -1237,7 +1237,7 @@
     "nationality": "United States",
     "region": "NA",
     "rlcsLanAppearances": 6,
-    "team": "Gen.G Mobil1 Racing"
+    "team": "None"
   },
   {
     "DOB": "27-03-2001",
@@ -1406,7 +1406,7 @@
     "name": "nass",
     "nationality": "Morocco",
     "region": "EU",
-    "rlcsLanAppearances": 3,
+    "rlcsLanAppearances": 4,
     "team": "Gentle Mates"
   },
   {
@@ -1436,7 +1436,7 @@
     "name": "Nwpo",
     "nationality": "Saudi Arabia",
     "region": "MENA",
-    "rlcsLanAppearances": 6,
+    "rlcsLanAppearances": 7,
     "team": "Twisted Minds"
   },
   {
@@ -1446,7 +1446,7 @@
     "name": "nxghtt",
     "nationality": "Brazil",
     "region": "SAM",
-    "rlcsLanAppearances": 6,
+    "rlcsLanAppearances": 7,
     "team": "Bigodes"
   },
   {
@@ -1456,7 +1456,7 @@
     "name": "oaly.",
     "nationality": "Netherlands",
     "region": "EU",
-    "rlcsLanAppearances": 7,
+    "rlcsLanAppearances": 8,
     "team": "Ninjas in Pyjamas"
   },
   {
@@ -1486,7 +1486,7 @@
     "name": "Oski",
     "nationality": "Poland",
     "region": "EU",
-    "rlcsLanAppearances": 10,
+    "rlcsLanAppearances": 11,
     "team": "Gentle Mates"
   },
   {
@@ -1604,9 +1604,9 @@
     "fullName": "Jack LeDuc",
     "id": 143966,
     "name": "reveal",
-    "nationality": "United States",
+    "nationality": "Canada",
     "region": "NA",
-    "rlcsLanAppearances": 5,
+    "rlcsLanAppearances": 6,
     "team": "Spacestation Gaming"
   },
   {
@@ -1616,7 +1616,7 @@
     "name": "Reysbull",
     "nationality": "Chile",
     "region": "SAM",
-    "rlcsLanAppearances": 9,
+    "rlcsLanAppearances": 10,
     "team": "MIBR"
   },
   {
@@ -1686,7 +1686,7 @@
     "name": "Rw9",
     "nationality": "Saudi Arabia",
     "region": "MENA",
-    "rlcsLanAppearances": 9,
+    "rlcsLanAppearances": 10,
     "team": "Team Falcons"
   },
   {
@@ -1696,7 +1696,7 @@
     "name": "Sad",
     "nationality": "Brazil",
     "region": "SAM",
-    "rlcsLanAppearances": 8,
+    "rlcsLanAppearances": 9,
     "team": "MIBR"
   },
   {
@@ -1707,7 +1707,7 @@
     "nationality": "Canada",
     "region": "MENA",
     "rlcsLanAppearances": 3,
-    "team": "Twisted Minds"
+    "team": "None"
   },
   {
     "DOB": "21-10-2005",
@@ -1746,7 +1746,7 @@
     "name": "Seikoo",
     "nationality": "France",
     "region": "EU",
-    "rlcsLanAppearances": 12,
+    "rlcsLanAppearances": 13,
     "team": "Man City Esports"
   },
   {
@@ -1757,7 +1757,7 @@
     "nationality": "Saudi Arabia",
     "region": "MENA",
     "rlcsLanAppearances": 3,
-    "team": "None"
+    "team": "Twisted Minds"
   },
   {
     "DOB": "08-08-2003",
@@ -1866,7 +1866,7 @@
     "name": "Snowyy",
     "nationality": "South Africa",
     "region": "SSA",
-    "rlcsLanAppearances": 6,
+    "rlcsLanAppearances": 7,
     "team": "Five Fears"
   },
   {
@@ -1877,7 +1877,7 @@
     "nationality": "Canada",
     "region": "NA",
     "rlcsLanAppearances": 3,
-    "team": "Next2Nu Esports"
+    "team": "Plot Twist"
   },
   {
     "DOB": "14-01-2009",
@@ -1886,7 +1886,7 @@
     "name": "Sphinx",
     "nationality": "Malaysia",
     "region": "APAC",
-    "rlcsLanAppearances": 6,
+    "rlcsLanAppearances": 7,
     "team": "TSM"
   },
   {
@@ -1907,7 +1907,7 @@
     "nationality": "Canada",
     "region": "NA",
     "rlcsLanAppearances": 7,
-    "team": "G.A.S."
+    "team": "g.g.s"
   },
   {
     "DOB": "27-12-2006",
@@ -1916,7 +1916,7 @@
     "name": "stizzy",
     "nationality": "Spain",
     "region": "EU",
-    "rlcsLanAppearances": 6,
+    "rlcsLanAppearances": 7,
     "team": "Team Vitality"
   },
   {
@@ -1946,7 +1946,7 @@
     "name": "swiftt.",
     "nationality": "Brazil",
     "region": "SAM",
-    "rlcsLanAppearances": 5,
+    "rlcsLanAppearances": 6,
     "team": "FURIA"
   },
   {
@@ -1986,7 +1986,7 @@
     "name": "Tawk",
     "nationality": "Canada",
     "region": "NA",
-    "rlcsLanAppearances": 2,
+    "rlcsLanAppearances": 3,
     "team": "Virtus.pro"
   },
   {
@@ -1996,7 +1996,7 @@
     "name": "tehqoz",
     "nationality": "Spain",
     "region": "SSA",
-    "rlcsLanAppearances": 2,
+    "rlcsLanAppearances": 3,
     "team": "Five Fears"
   },
   {
@@ -2046,7 +2046,7 @@
     "name": "Torsos",
     "nationality": "Australia",
     "region": "OCE",
-    "rlcsLanAppearances": 18,
+    "rlcsLanAppearances": 19,
     "team": "Wildcard"
   },
   {
@@ -2056,7 +2056,7 @@
     "name": "trk511",
     "nationality": "Saudi Arabia",
     "region": "MENA",
-    "rlcsLanAppearances": 14,
+    "rlcsLanAppearances": 15,
     "team": "Twisted Minds"
   },
   {
@@ -2106,7 +2106,7 @@
     "name": "Vatira",
     "nationality": "France",
     "region": "EU",
-    "rlcsLanAppearances": 15,
+    "rlcsLanAppearances": 16,
     "team": "Karmine Corp"
   },
   {
@@ -2166,7 +2166,7 @@
     "name": "Wahvey",
     "nationality": "United States",
     "region": "NA",
-    "rlcsLanAppearances": 3,
+    "rlcsLanAppearances": 4,
     "team": "Virtus.pro"
   },
   {
@@ -2216,7 +2216,7 @@
     "name": "yANXNZ",
     "nationality": "Brazil",
     "region": "SAM",
-    "rlcsLanAppearances": 13,
+    "rlcsLanAppearances": 14,
     "team": "FURIA"
   },
   {
@@ -2246,7 +2246,7 @@
     "name": "zach",
     "nationality": "United States",
     "region": "NA",
-    "rlcsLanAppearances": 3,
+    "rlcsLanAppearances": 4,
     "team": "Spacestation Gaming"
   },
   {
@@ -2266,7 +2266,7 @@
     "name": "zen",
     "nationality": "France",
     "region": "EU",
-    "rlcsLanAppearances": 11,
+    "rlcsLanAppearances": 12,
     "team": "Team Vitality"
   },
   {

@@ -69,11 +69,8 @@ REQUIRED_FIELDS = set(
 # shouldn't the team field be correct? Right now it wouldn't be because a player
 # can only be in one team and that would be G.A.S. for GarrettG.
 PLAYERS_WITH_MULTIPLE_TEAMS = {
-    "ajg": "Mate y Tapa",
-    "AtomiK": "Mate y Tapa",
-    "Dorito": "Mate y Tapa",
     "DRUFINHO": "Bigodes",
-    "GarrettG": "G.A.S.",
+    "GarrettG": "g.g.s",
     "Gyro.": "Unreal Nightmare",
     "Hockser": "The Boys",
     "Kronovi": "The Demunz",
@@ -81,10 +78,8 @@ PLAYERS_WITH_MULTIPLE_TEAMS = {
     "RelatingWave": "Strictly Business",
     "Rezears": "The LANimals",
     "Roll Dizz": "Deleted Gaming",
-    "sosa": "Next2Nu Esports",
-    "SquishyMuffinz": "G.A.S.",
+    "SquishyMuffinz": "g.g.s",
     "tehqoz": "Five Fears",
-    "Yukeo": "dmy",
 }
 
 
@@ -183,6 +178,9 @@ def _get_rlcs_tournaments():
         # It would be nice to have a better way to check for 1v1 LANs vs 3v3 ones.
         # Maybe the format of the page will get updated later on.
         if "1v1" in url:
+            continue
+        # Same thing for 2v2.
+        if "2v2" in url:
             continue
         # The Kick-Off Weekend Showmatch is listed as a regular tournament so
         # we need to skip it.
