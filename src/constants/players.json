@@ -17,7 +17,7 @@
     "nationality": "South Africa",
     "region": "SSA",
     "rlcsLanAppearances": 4,
-    "team": "Pioneers"
+    "team": "None"
   },
   {
     "DOB": "17-05-2006",
@@ -27,7 +27,7 @@
     "nationality": "United States",
     "region": "NA",
     "rlcsLanAppearances": 4,
-    "team": "Virtus.pro"
+    "team": "NRG"
   },
   {
     "DOB": "30-06-2008",
@@ -37,7 +37,7 @@
     "nationality": "Saudi Arabia",
     "region": "MENA",
     "rlcsLanAppearances": 3,
-    "team": "R8 Esports"
+    "team": "5Head"
   },
   {
     "DOB": "10-09-2000",
@@ -87,7 +87,7 @@
     "nationality": "Argentina",
     "region": "EU",
     "rlcsLanAppearances": 5,
-    "team": "Mate y Tapa"
+    "team": "Team Heretics"
   },
   {
     "DOB": "31-03-1997",
@@ -137,7 +137,7 @@
     "nationality": "Saudi Arabia",
     "region": "MENA",
     "rlcsLanAppearances": 1,
-    "team": "Espada"
+    "team": "None"
   },
   {
     "DOB": "01-04-2004",
@@ -147,7 +147,7 @@
     "nationality": "United States",
     "region": "NA",
     "rlcsLanAppearances": 1,
-    "team": "Fellas"
+    "team": "Fortnite Flick"
   },
   {
     "DOB": "23-09-2003",
@@ -157,7 +157,7 @@
     "nationality": "England",
     "region": "EU",
     "rlcsLanAppearances": 14,
-    "team": "Dignitas"
+    "team": "Gen.G Mobil1 Racing"
   },
   {
     "DOB": "11-03-2005",
@@ -167,7 +167,7 @@
     "nationality": "England",
     "region": "EU",
     "rlcsLanAppearances": 13,
-    "team": "Gentle Mates"
+    "team": "All Gamers Global"
   },
   {
     "DOB": "16-03-2002",
@@ -197,7 +197,7 @@
     "nationality": "United States",
     "region": "NA",
     "rlcsLanAppearances": 16,
-    "team": "NRG"
+    "team": "Shopify Rebellion"
   },
   {
     "DOB": "01-10-2004",
@@ -207,17 +207,17 @@
     "nationality": "Spain",
     "region": "EU",
     "rlcsLanAppearances": 6,
-    "team": "Mate y Tapa"
+    "team": "Team Heretics"
   },
   {
     "DOB": "22-02-2007",
     "fullName": "Tristan Soyez",
     "id": 97231,
-    "name": "Atow.",
+    "name": "Atow",
     "nationality": "Belgium",
     "region": "EU",
     "rlcsLanAppearances": 14,
-    "team": "Karmine Corp"
+    "team": "Gentle Mates"
   },
   {
     "DOB": "19-09-1995",
@@ -257,7 +257,7 @@
     "nationality": "Belgium",
     "region": "EU",
     "rlcsLanAppearances": 4,
-    "team": "TRKF Esport"
+    "team": "Hey, its me, its joshyv."
   },
   {
     "DOB": "15-05-2004",
@@ -297,7 +297,7 @@
     "nationality": "United States",
     "region": "NA",
     "rlcsLanAppearances": 13,
-    "team": "NRG"
+    "team": "Gen.G Mobil1 Racing"
   },
   {
     "DOB": "05-06-2006",
@@ -307,7 +307,7 @@
     "nationality": "Brazil",
     "region": "SAM",
     "rlcsLanAppearances": 4,
-    "team": "Bigodes"
+    "team": "FaZe Clan"
   },
   {
     "DOB": "11-12-2001",
@@ -337,7 +337,7 @@
     "nationality": "Japan",
     "region": "APAC",
     "rlcsLanAppearances": 1,
-    "team": "None"
+    "team": "Nimmt55"
   },
   {
     "DOB": "01-08-2003",
@@ -347,7 +347,7 @@
     "nationality": "Brazil",
     "region": "SAM",
     "rlcsLanAppearances": 7,
-    "team": "None"
+    "team": "parmiticos"
   },
   {
     "DOB": "20-05-2001",
@@ -367,7 +367,7 @@
     "nationality": "Germany",
     "region": "APAC",
     "rlcsLanAppearances": 7,
-    "team": "TSM"
+    "team": "Wolves Esports"
   },
   {
     "DOB": "16-03-2001",
@@ -417,7 +417,7 @@
     "nationality": "United States",
     "region": "NA",
     "rlcsLanAppearances": 14,
-    "team": "FUT Esports"
+    "team": "Gen.G Mobil1 Racing"
   },
   {
     "DOB": "06-08-1998",
@@ -467,7 +467,7 @@
     "nationality": "United States",
     "region": "NA",
     "rlcsLanAppearances": 13,
-    "team": "NRG"
+    "team": "Shopify Rebellion"
   },
   {
     "DOB": "22-02-1999",
@@ -515,9 +515,9 @@
     "id": 145894,
     "name": "diaz",
     "nationality": "Brazil",
-    "region": "NA",
+    "region": "EU",
     "rlcsLanAppearances": 5,
-    "team": "Spacestation Gaming"
+    "team": "Team Vitality"
   },
   {
     "DOB": "08-08-2000",
@@ -531,13 +531,13 @@
   },
   {
     "DOB": "19-02-2004",
-    "fullName": "Ivan Ruiz Jim\u00e9nez",
+    "fullName": "Iv\u00e1n Ruiz Jim\u00e9nez",
     "id": 117951,
     "name": "Dorito",
     "nationality": "Spain",
     "region": "EU",
     "rlcsLanAppearances": 4,
-    "team": "Mate y Tapa"
+    "team": "Team Heretics"
   },
   {
     "DOB": "06-10-2007",
@@ -577,7 +577,7 @@
     "nationality": "Brazil",
     "region": "SAM",
     "rlcsLanAppearances": 4,
-    "team": "Disasterclass"
+    "team": "PCS Stride"
   },
   {
     "DOB": "28-06-2005",
@@ -587,7 +587,7 @@
     "nationality": "Brazil",
     "region": "SAM",
     "rlcsLanAppearances": 10,
-    "team": "Bigodes"
+    "team": "M80"
   },
   {
     "DOB": "29-06-2002",
@@ -597,7 +597,7 @@
     "nationality": "England",
     "region": "NA",
     "rlcsLanAppearances": 2,
-    "team": "Gates of Olympus"
+    "team": "All Gamers Global"
   },
   {
     "DOB": "28-09-2003",
@@ -607,7 +607,7 @@
     "nationality": "Denmark",
     "region": "EU",
     "rlcsLanAppearances": 2,
-    "team": "Man City Esports"
+    "team": "Radosin Corp"
   },
   {
     "DOB": "28-06-1996",
@@ -627,7 +627,7 @@
     "nationality": "United States",
     "region": "NA",
     "rlcsLanAppearances": 1,
-    "team": "None"
+    "team": "Next2Nu Esports"
   },
   {
     "DOB": "31-10-2002",
@@ -637,7 +637,7 @@
     "nationality": "France",
     "region": "EU",
     "rlcsLanAppearances": 15,
-    "team": "Team Vitality"
+    "team": "Ikkaku"
   },
   {
     "DOB": "22-08-1998",
@@ -687,7 +687,7 @@
     "nationality": "France",
     "region": "EU",
     "rlcsLanAppearances": 5,
-    "team": "Karmine Corp"
+    "team": "None"
   },
   {
     "DOB": "06-12-2004",
@@ -697,7 +697,7 @@
     "nationality": "Australia",
     "region": "OCE",
     "rlcsLanAppearances": 14,
-    "team": "Wildcard"
+    "team": "PWR"
   },
   {
     "DOB": "18-03-2005",
@@ -757,7 +757,7 @@
     "nationality": "Germany",
     "region": "EU",
     "rlcsLanAppearances": 3,
-    "team": "None"
+    "team": "Radosin Corp"
   },
   {
     "DOB": "22-02-1996",
@@ -777,7 +777,7 @@
     "nationality": "United States",
     "region": "NA",
     "rlcsLanAppearances": 11,
-    "team": "g.g.s"
+    "team": "Lil Step Bros"
   },
   {
     "DOB": "14-10-2005",
@@ -787,7 +787,7 @@
     "nationality": "Saudi Arabia",
     "region": "MENA",
     "rlcsLanAppearances": 3,
-    "team": "R8 Esports"
+    "team": "Twisted Minds"
   },
   {
     "DOB": "30-06-2000",
@@ -807,7 +807,7 @@
     "nationality": "France",
     "region": "EU",
     "rlcsLanAppearances": 1,
-    "team": "NOVO Esports"
+    "team": "None"
   },
   {
     "DOB": "05-04-1996",
@@ -827,7 +827,7 @@
     "nationality": "South Africa",
     "region": "SSA",
     "rlcsLanAppearances": 3,
-    "team": "Five Fears"
+    "team": "Pioneers"
   },
   {
     "DOB": "13-10-2002",
@@ -857,7 +857,7 @@
     "nationality": "Australia",
     "region": "OCE",
     "rlcsLanAppearances": 4,
-    "team": "Canterbury-Bankstown Bulldogs"
+    "team": "Wildcard"
   },
   {
     "DOB": "23-01-2002",
@@ -887,7 +887,7 @@
     "nationality": "Austria",
     "region": "EU",
     "rlcsLanAppearances": 1,
-    "team": "None"
+    "team": "SK Gaming"
   },
   {
     "DOB": "01-01-1997",
@@ -927,7 +927,7 @@
     "nationality": "Canada",
     "region": "NA",
     "rlcsLanAppearances": 14,
-    "team": "None"
+    "team": "Wildcard"
   },
   {
     "DOB": "08-03-2005",
@@ -937,7 +937,7 @@
     "nationality": "Netherlands",
     "region": "EU",
     "rlcsLanAppearances": 13,
-    "team": "Ninjas in Pyjamas"
+    "team": "M80"
   },
   {
     "DOB": "25-12-2005",
@@ -947,7 +947,7 @@
     "nationality": "England",
     "region": "EU",
     "rlcsLanAppearances": 11,
-    "team": "The LANimals"
+    "team": "All Gamers Global"
   },
   {
     "DOB": "05-08-2002",
@@ -967,7 +967,7 @@
     "nationality": "France",
     "region": "EU",
     "rlcsLanAppearances": 10,
-    "team": "Karmine Corp"
+    "team": "Geekay Esports"
   },
   {
     "DOB": "03-02-2000",
@@ -1027,7 +1027,7 @@
     "nationality": "France",
     "region": "EU",
     "rlcsLanAppearances": 4,
-    "team": "None"
+    "team": "Geekay Esports"
   },
   {
     "DOB": "22-05-1998",
@@ -1047,7 +1047,7 @@
     "nationality": "Thailand",
     "region": "APAC",
     "rlcsLanAppearances": 4,
-    "team": "TSM"
+    "team": "Wolves Esports"
   },
   {
     "DOB": "10-06-2007",
@@ -1077,7 +1077,7 @@
     "nationality": "Mexico",
     "region": "NA",
     "rlcsLanAppearances": 6,
-    "team": "Shopify Rebellion"
+    "team": "None"
   },
   {
     "DOB": "30-08-1997",
@@ -1097,7 +1097,7 @@
     "nationality": "Italy",
     "region": "EU",
     "rlcsLanAppearances": 4,
-    "team": "None"
+    "team": "arancini"
   },
   {
     "DOB": "20-02-2006",
@@ -1107,7 +1107,7 @@
     "nationality": "Brazil",
     "region": "SAM",
     "rlcsLanAppearances": 9,
-    "team": "BS+COMPETITION"
+    "team": "FURIA"
   },
   {
     "DOB": "31-10-1999",
@@ -1167,7 +1167,7 @@
     "nationality": "United States",
     "region": "NA",
     "rlcsLanAppearances": 12,
-    "team": "Shopify Rebellion"
+    "team": "FUT Esports"
   },
   {
     "DOB": "29-03-2005",
@@ -1177,7 +1177,7 @@
     "nationality": "Brazil",
     "region": "SAM",
     "rlcsLanAppearances": 12,
-    "team": "FURIA"
+    "team": "FaZe Clan"
   },
   {
     "DOB": "15-11-2002",
@@ -1187,7 +1187,7 @@
     "nationality": "France",
     "region": "EU",
     "rlcsLanAppearances": 15,
-    "team": "Twisted Minds"
+    "team": "Karmine Corp"
   },
   {
     "DOB": "23-02-1995",
@@ -1207,7 +1207,7 @@
     "nationality": "Kuwait",
     "region": "MENA",
     "rlcsLanAppearances": 2,
-    "team": "R8 Esports"
+    "team": "5Head"
   },
   {
     "DOB": "03-06-2005",
@@ -1237,7 +1237,7 @@
     "nationality": "United States",
     "region": "NA",
     "rlcsLanAppearances": 6,
-    "team": "None"
+    "team": "Next2Nu Esports"
   },
   {
     "DOB": "27-03-2001",
@@ -1267,7 +1267,7 @@
     "nationality": "Japan",
     "region": "APAC",
     "rlcsLanAppearances": 1,
-    "team": "None"
+    "team": "Nimmt55"
   },
   {
     "DOB": "05-10-2002",
@@ -1337,7 +1337,7 @@
     "nationality": "Japan",
     "region": "APAC",
     "rlcsLanAppearances": 1,
-    "team": "None"
+    "team": "Nimmt55"
   },
   {
     "DOB": "22-08-2003",
@@ -1397,7 +1397,7 @@
     "nationality": "Brazil",
     "region": "SAM",
     "rlcsLanAppearances": 7,
-    "team": "Plot Twist"
+    "team": "M80"
   },
   {
     "DOB": "12-01-2007",
@@ -1407,7 +1407,7 @@
     "nationality": "Morocco",
     "region": "EU",
     "rlcsLanAppearances": 4,
-    "team": "Gentle Mates"
+    "team": "Team Vitality"
   },
   {
     "DOB": "12-12-2008",
@@ -1417,7 +1417,7 @@
     "nationality": "Denmark",
     "region": "EU",
     "rlcsLanAppearances": 1,
-    "team": "NOVO Esports"
+    "team": "NOT"
   },
   {
     "DOB": "02-02-2002",
@@ -1453,11 +1453,11 @@
     "DOB": "24-11-2003",
     "fullName": "Ole van Doorn",
     "id": 80578,
-    "name": "oaly.",
+    "name": "oaly",
     "nationality": "Netherlands",
     "region": "EU",
     "rlcsLanAppearances": 8,
-    "team": "Ninjas in Pyjamas"
+    "team": "All Gamers Global"
   },
   {
     "DOB": "19-12-2002",
@@ -1487,7 +1487,7 @@
     "nationality": "Poland",
     "region": "EU",
     "rlcsLanAppearances": 11,
-    "team": "Gentle Mates"
+    "team": "Team Vitality"
   },
   {
     "DOB": "19-09-2003",
@@ -1517,7 +1517,7 @@
     "nationality": "Brazil",
     "region": "SAM",
     "rlcsLanAppearances": 1,
-    "team": "Sangres"
+    "team": "Finishers Esports"
   },
   {
     "DOB": "04-08-1996",
@@ -1537,7 +1537,7 @@
     "nationality": "France",
     "region": "EU",
     "rlcsLanAppearances": 7,
-    "team": "Kaydop Corp"
+    "team": "Radosin Corp"
   },
   {
     "DOB": "03-05-2001",
@@ -1587,7 +1587,7 @@
     "nationality": "Brazil",
     "region": "SAM",
     "rlcsLanAppearances": 1,
-    "team": "Sunset"
+    "team": "None"
   },
   {
     "DOB": "02-01-2003",
@@ -1627,17 +1627,17 @@
     "nationality": "Germany",
     "region": "EU",
     "rlcsLanAppearances": 1,
-    "team": "The LANimals"
+    "team": "Ikkaku"
   },
   {
     "DOB": "05-09-2004",
     "fullName": "Finlay Ferguson",
     "id": 85652,
-    "name": "rise.",
+    "name": "rise",
     "nationality": "England",
     "region": "EU",
     "rlcsLanAppearances": 13,
-    "team": "The LANimals"
+    "team": "None"
   },
   {
     "DOB": "30-04-2002",
@@ -1717,7 +1717,7 @@
     "nationality": "France",
     "region": "EU",
     "rlcsLanAppearances": 1,
-    "team": "None"
+    "team": "CALIENTE"
   },
   {
     "DOB": "02-09-2005",
@@ -1747,7 +1747,7 @@
     "nationality": "France",
     "region": "EU",
     "rlcsLanAppearances": 13,
-    "team": "Man City Esports"
+    "team": "Geekay Esports"
   },
   {
     "DOB": "28-05-2001",
@@ -1757,7 +1757,7 @@
     "nationality": "Saudi Arabia",
     "region": "MENA",
     "rlcsLanAppearances": 3,
-    "team": "Twisted Minds"
+    "team": "None"
   },
   {
     "DOB": "08-08-2003",
@@ -1847,7 +1847,7 @@
     "nationality": "Denmark",
     "region": "EU",
     "rlcsLanAppearances": 1,
-    "team": "Gentle Mates"
+    "team": "None"
   },
   {
     "DOB": "23-04-2003",
@@ -1857,7 +1857,7 @@
     "nationality": "Brazil",
     "region": "SAM",
     "rlcsLanAppearances": 1,
-    "team": "None"
+    "team": "parmiticos"
   },
   {
     "DOB": "12-07-2000",
@@ -1877,7 +1877,7 @@
     "nationality": "Canada",
     "region": "NA",
     "rlcsLanAppearances": 3,
-    "team": "Plot Twist"
+    "team": "arancini"
   },
   {
     "DOB": "14-01-2009",
@@ -1887,7 +1887,7 @@
     "nationality": "Malaysia",
     "region": "APAC",
     "rlcsLanAppearances": 7,
-    "team": "TSM"
+    "team": "Wolves Esports"
   },
   {
     "DOB": "20-12-2000",
@@ -1917,7 +1917,7 @@
     "nationality": "Spain",
     "region": "EU",
     "rlcsLanAppearances": 7,
-    "team": "Team Vitality"
+    "team": "Ninjas in Pyjamas"
   },
   {
     "DOB": "16-10-2005",
@@ -1927,7 +1927,7 @@
     "nationality": "Australia",
     "region": "OCE",
     "rlcsLanAppearances": 10,
-    "team": "PWR"
+    "team": "None"
   },
   {
     "DOB": "07-08-2005",
@@ -1987,7 +1987,7 @@
     "nationality": "Canada",
     "region": "NA",
     "rlcsLanAppearances": 3,
-    "team": "Virtus.pro"
+    "team": "Gen.G Mobil1 Racing"
   },
   {
     "DOB": "14-03-2006",
@@ -1997,7 +1997,7 @@
     "nationality": "Spain",
     "region": "SSA",
     "rlcsLanAppearances": 3,
-    "team": "Five Fears"
+    "team": "Pioneers"
   },
   {
     "DOB": "20-09-2000",
@@ -2017,7 +2017,7 @@
     "nationality": "Netherlands",
     "region": "EU",
     "rlcsLanAppearances": 2,
-    "team": "CRIMINALS"
+    "team": "NOKAR Esport"
   },
   {
     "DOB": "06-06-2000",
@@ -2047,7 +2047,7 @@
     "nationality": "Australia",
     "region": "OCE",
     "rlcsLanAppearances": 19,
-    "team": "Wildcard"
+    "team": "None"
   },
   {
     "DOB": "26-07-2005",
@@ -2107,7 +2107,7 @@
     "nationality": "France",
     "region": "EU",
     "rlcsLanAppearances": 16,
-    "team": "Karmine Corp"
+    "team": "Gentle Mates"
   },
   {
     "DOB": "11-08-2002",
@@ -2117,7 +2117,7 @@
     "nationality": "Saudi Arabia",
     "region": "MENA",
     "rlcsLanAppearances": 1,
-    "team": "None"
+    "team": "shmn8a mr7"
   },
   {
     "DOB": "02-11-1998",
@@ -2127,7 +2127,7 @@
     "nationality": "Netherlands",
     "region": "EU",
     "rlcsLanAppearances": 5,
-    "team": "Shopify Rebellion"
+    "team": "Ninjas in Pyjamas"
   },
   {
     "DOB": "21-08-2003",
@@ -2167,7 +2167,7 @@
     "nationality": "United States",
     "region": "NA",
     "rlcsLanAppearances": 4,
-    "team": "Virtus.pro"
+    "team": "NRG"
   },
   {
     "DOB": "07-02-1997",
@@ -2227,7 +2227,7 @@
     "nationality": "France",
     "region": "EU",
     "rlcsLanAppearances": 1,
-    "team": "NOKAR Esport"
+    "team": "Ikkaku"
   },
   {
     "DOB": "26-01-2000",
@@ -2237,7 +2237,7 @@
     "nationality": "Austria",
     "region": "EU",
     "rlcsLanAppearances": 2,
-    "team": "Die Schmackofatzen"
+    "team": "True Neutral"
   },
   {
     "DOB": "05-11-2009",
@@ -2267,7 +2267,7 @@
     "nationality": "France",
     "region": "EU",
     "rlcsLanAppearances": 12,
-    "team": "Team Vitality"
+    "team": "Gentle Mates"
   },
   {
     "DOB": "22-02-2002",
@@ -2287,6 +2287,6 @@
     "nationality": "Saudi Arabia",
     "region": "MENA",
     "rlcsLanAppearances": 1,
-    "team": "R8 Esports"
+    "team": "5Head"
   }
 ]

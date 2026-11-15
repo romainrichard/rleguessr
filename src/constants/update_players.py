@@ -69,17 +69,17 @@ REQUIRED_FIELDS = set(
 # shouldn't the team field be correct? Right now it wouldn't be because a player
 # can only be in one team and that would be G.A.S. for GarrettG.
 PLAYERS_WITH_MULTIPLE_TEAMS = {
-    "DRUFINHO": "Bigodes",
-    "GarrettG": "g.g.s",
+    "DRUFINHO": "M80",
+    "GarrettG": "Lil Step Bros",
     "Gyro.": "Unreal Nightmare",
     "Hockser": "The Boys",
     "Kronovi": "The Demunz",
-    "Motta": "Plot Twist",
+    "Motta": "M80",
     "RelatingWave": "Strictly Business",
-    "Rezears": "The LANimals",
+    "Rezears": "Ikkaku",
     "Roll Dizz": "Deleted Gaming",
     "SquishyMuffinz": "g.g.s",
-    "tehqoz": "Five Fears",
+    "tehqoz": "Pioneers",
 }
 
 
